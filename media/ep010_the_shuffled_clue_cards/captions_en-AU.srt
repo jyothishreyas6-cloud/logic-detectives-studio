@@ -1,0 +1,136 @@
+1
+00:00:00,350 --> 00:00:01,707
+BRAMBLE: Case open!
+
+2
+00:00:01,707 --> 00:00:04,945
+OTTO: Oh no! Pip's clue cards got shuffled!
+
+3
+00:00:05,145 --> 00:00:07,972
+IVY: Now we can't find the treasure.
+
+4
+00:00:08,272 --> 00:00:11,784
+Today's case: the shuffled clue cards.
+
+5
+00:00:12,084 --> 00:00:15,210
+In order means smallest to biggest.
+
+6
+00:00:15,510 --> 00:00:18,469
+Like ticket numbers at the deli.
+
+7
+00:00:19,069 --> 00:00:22,500
+Pip's treasure hunt has four clue cards.
+
+8
+00:00:22,700 --> 00:00:25,340
+Which card comes first?
+
+9
+00:00:25,740 --> 00:00:29,584
+OTTO: Easy! One is smallest. Thirty-one goes first!
+
+10
+00:00:29,784 --> 00:00:33,444
+IVY: Hmm. Thirty-one sounds like a big number.
+
+11
+00:00:33,644 --> 00:00:36,062
+OTTO: But one is the smallest!
+
+12
+00:00:36,462 --> 00:00:39,135
+BRAMBLE: Let's not guess. Let's test.
+
+13
+00:00:39,535 --> 00:00:43,475
+BRAMBLE: Point to the card you think is smallest.
+
+14
+00:00:46,575 --> 00:00:49,209
+BRAMBLE: Which card should go first?
+
+15
+00:00:49,609 --> 00:00:52,142
+A. Fifteen first.
+
+16
+00:00:52,342 --> 00:00:55,031
+B. Thirty-one first.
+
+17
+00:00:55,231 --> 00:00:57,144
+Pause and think.
+
+18
+00:01:01,744 --> 00:01:04,391
+Look at the tens first.
+
+19
+00:01:04,991 --> 00:01:08,113
+Fifteen and eighteen have one ten.
+
+20
+00:01:08,513 --> 00:01:12,517
+Twenty-three has two. Thirty-one has three.
+
+21
+00:01:12,917 --> 00:01:17,048
+Five is less than eight. So fifteen first.
+
+22
+00:01:17,648 --> 00:01:20,637
+It's A! Fifteen first.
+
+23
+00:01:20,837 --> 00:01:23,973
+OTTO: Oh! I looked at the ones first!
+
+24
+00:01:24,373 --> 00:01:26,624
+BRAMBLE: Let's check another way.
+
+25
+00:01:26,824 --> 00:01:30,327
+Find each number on the number line.
+
+26
+00:01:30,527 --> 00:01:34,550
+Fifteen, eighteen, twenty-three, thirty-one.
+
+27
+00:01:34,950 --> 00:01:37,705
+IVY: Smallest to biggest! Same order!
+
+28
+00:01:38,105 --> 00:01:39,497
+BRAMBLE: Case solved!
+
+29
+00:01:40,997 --> 00:01:44,242
+OTTO: The last clue says... tidy-up time!
+
+30
+00:01:44,442 --> 00:01:47,131
+IVY: Ha! Pip is very sneaky.
+
+31
+00:01:47,531 --> 00:01:50,763
+Remember. Look at the tens first.
+
+32
+00:01:51,263 --> 00:01:55,976
+Say it with me. Look at the tens first.
+
+33
+00:01:57,776 --> 00:02:02,234
+Try it at home. Put family ages in order.
+
+34
+00:02:02,734 --> 00:02:05,815
+Next case: the fair test.
+

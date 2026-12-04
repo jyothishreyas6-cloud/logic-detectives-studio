@@ -294,7 +294,7 @@ def number_line(ctx, ep, T):
         ctx.line_to(nl_x(v), LINE_Y + (18 if big else 9))
         ctx.stroke()
         if big:
-            letter(ctx, str(v), nl_x(v), LINE_Y + 52, 30, "#7A6A58", a)
+            letter(ctx, str(v), nl_x(v), LINE_Y + 54, 36, "#7A6A58", a)
     for k, n in enumerate(NUMS):
         t = word_t(ep, 25, k, 4)
         b = a * prog(T, t, t + 0.25)
@@ -320,8 +320,8 @@ def cues(ep):
         ("ring", ep.s(1) - 0.1, ep.e(2) + 0.5, RUG[0], CARD_Y, 450, 200),
         ("zoom", ep.s(8) - 0.2, ep.e(10) + 0.5, 540, 1150, 1.1),
         ("ring", ep.s(12) - 0.1, ep.e(12) + 3.8, RUG[0], CARD_Y, 450, 200),
-        ("ring", ep.s(18) - 0.1, ep.e(18) + 0.4, 340, CARD_Y, 200, 150),
-        ("ring", ep.s(19) - 0.1, ep.e(19) + 0.4, 740, CARD_Y, 200, 150),
+        ("ring", ep.s(18) - 0.1, ep.e(18) + 0.4, 740, CARD_Y, 200, 150),
+        ("ring", ep.s(19) - 0.1, ep.e(19) + 0.4, 340, CARD_Y, 200, 150),
         ("ring", ep.s(22) - 0.1, ep.e(22) + 0.6, RUG[0], CARD_Y, 450, 200),
         ("zoom", ep.s(28) - 0.4, ep.e(29) + 0.6, 540, 1300, 1.12),
     ]
@@ -497,20 +497,20 @@ def cards(ctx, ep, T):
     if fa > 0:
         card(ctx, 190, 170, 700, 360, fa, "#FBF1DC", 1.0)
         text(ctx, "Clue 31", W / 2, 240, 46, "#9C7429", fa)
-        fb = fa * prog(T, word_t(ep, 28, 4, 6), word_t(ep, 28, 4, 6) + 0.3)
+        fb = fa * prog(T, word_t(ep, 28, 3, 6), word_t(ep, 28, 3, 6) + 0.3)
         text(ctx, "The treasure is...", W / 2, 330, 54, INK, fa)
         text(ctx, "tidy-up time!", W / 2, 430, 66, INK, fb)
     # recap
     ra = window(T, S(30) - 0.3, S(33) - 0.1, 0.5, 0.5)
     if ra > 0:
-        card(ctx, 30, 130, 1020, 900, ra, "#FBF6EC", 1.0)
+        card(ctx, 30, 130, 1020, 1010, ra, "#FBF6EC", 1.0)
         rrect(ctx, 300, 160, 480, 110, 50, OCHRE, ra)
         text(ctx, "Remember", W / 2, 215, 62, "#FFFFFF", ra)
         r1 = ra * prog(T, S(30) + 0.3, S(30) + 0.9)
         rrect(ctx, 100, 300, 880, 320, 36, "#FFFFFF", 0.95 * r1)
         ctx.push_group()
         for k, n in enumerate(NUMS):
-            clue_card(ctx, W / 2 - 240 + k * 160, 410, n, 1.0, 0.0, sc=0.5, tens=1.0)
+            clue_card(ctx, W / 2 - 270 + k * 180, 412, n, 1.0, 0.0, sc=0.6, tens=1.0)
         text(ctx, "Look at the tens first.", W / 2, 560, 58, INK)
         ctx.pop_group_to_source()
         ctx.paint_with_alpha(r1)

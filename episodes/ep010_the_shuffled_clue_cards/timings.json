@@ -1,0 +1,206 @@
+[
+ {
+  "who": "B",
+  "text": "Case open!",
+  "start": 0.35,
+  "end": 1.307
+ },
+ {
+  "who": "O",
+  "text": "Oh no! Pip's clue cards got shuffled!",
+  "start": 1.707,
+  "end": 4.545
+ },
+ {
+  "who": "I",
+  "text": "Now we can't find the treasure.",
+  "start": 5.145,
+  "end": 7.572
+ },
+ {
+  "who": "N",
+  "text": "Today's case: the shuffled clue cards.",
+  "start": 8.272,
+  "end": 11.384
+ },
+ {
+  "who": "N",
+  "text": "In order means smallest to biggest.",
+  "start": 12.084,
+  "end": 14.81
+ },
+ {
+  "who": "N",
+  "text": "Like ticket numbers at the deli.",
+  "start": 15.51,
+  "end": 18.069
+ },
+ {
+  "who": "N",
+  "text": "Pip's treasure hunt has four clue cards.",
+  "start": 19.069,
+  "end": 22.1
+ },
+ {
+  "who": "N",
+  "text": "Which card comes first?",
+  "start": 22.7,
+  "end": 24.94
+ },
+ {
+  "who": "O",
+  "text": "Easy! One is smallest. Thirty-one goes first!",
+  "start": 25.74,
+  "end": 29.184
+ },
+ {
+  "who": "I",
+  "text": "Hmm. Thirty-one sounds like a big number.",
+  "start": 29.784,
+  "end": 33.044
+ },
+ {
+  "who": "O",
+  "text": "But one is the smallest!",
+  "start": 33.644,
+  "end": 35.662
+ },
+ {
+  "who": "B",
+  "text": "Let's not guess. Let's test.",
+  "start": 36.462,
+  "end": 38.735
+ },
+ {
+  "who": "B",
+  "text": "Point to the card you think is smallest.",
+  "start": 39.535,
+  "end": 43.075
+ },
+ {
+  "who": "B",
+  "text": "Which card should go first?",
+  "start": 46.575,
+  "end": 48.809
+ },
+ {
+  "who": "N",
+  "text": "A. Fifteen first.",
+  "start": 49.609,
+  "end": 51.742
+ },
+ {
+  "who": "N",
+  "text": "B. Thirty-one first.",
+  "start": 52.342,
+  "end": 54.631
+ },
+ {
+  "who": "N",
+  "text": "Pause and think.",
+  "start": 55.231,
+  "end": 56.744
+ },
+ {
+  "who": "N",
+  "text": "Look at the tens first.",
+  "start": 61.744,
+  "end": 63.991
+ },
+ {
+  "who": "N",
+  "text": "Fifteen and eighteen have one ten.",
+  "start": 64.991,
+  "end": 67.713
+ },
+ {
+  "who": "N",
+  "text": "Twenty-three has two. Thirty-one has three.",
+  "start": 68.513,
+  "end": 72.117
+ },
+ {
+  "who": "N",
+  "text": "Five is less than eight. So fifteen first.",
+  "start": 72.917,
+  "end": 76.648
+ },
+ {
+  "who": "N",
+  "text": "It's A! Fifteen first.",
+  "start": 77.648,
+  "end": 80.237
+ },
+ {
+  "who": "O",
+  "text": "Oh! I looked at the ones first!",
+  "start": 80.837,
+  "end": 83.573
+ },
+ {
+  "who": "B",
+  "text": "Let's check another way.",
+  "start": 84.373,
+  "end": 86.224
+ },
+ {
+  "who": "N",
+  "text": "Find each number on the number line.",
+  "start": 86.824,
+  "end": 89.927
+ },
+ {
+  "who": "N",
+  "text": "Fifteen, eighteen, twenty-three, thirty-one.",
+  "start": 90.527,
+  "end": 94.15
+ },
+ {
+  "who": "I",
+  "text": "Smallest to biggest! Same order!",
+  "start": 94.95,
+  "end": 97.305
+ },
+ {
+  "who": "B",
+  "text": "Case solved!",
+  "start": 98.105,
+  "end": 99.097
+ },
+ {
+  "who": "O",
+  "text": "The last clue says... tidy-up time!",
+  "start": 100.997,
+  "end": 103.842
+ },
+ {
+  "who": "I",
+  "text": "Ha! Pip is very sneaky.",
+  "start": 104.442,
+  "end": 106.731
+ },
+ {
+  "who": "N",
+  "text": "Remember. Look at the tens first.",
+  "start": 107.531,
+  "end": 110.363
+ },
+ {
+  "who": "N",
+  "text": "Say it with me. Look at the tens first.",
+  "start": 111.263,
+  "end": 115.576
+ },
+ {
+  "who": "N",
+  "text": "Try it at home. Put family ages in order.",
+  "start": 117.776,
+  "end": 121.834
+ },
+ {
+  "who": "N",
+  "text": "Next case: the fair test.",
+  "start": 122.734,
+  "end": 125.415
+ }
+]

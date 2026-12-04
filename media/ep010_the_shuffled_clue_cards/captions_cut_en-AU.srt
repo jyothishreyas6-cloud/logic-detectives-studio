@@ -1,0 +1,64 @@
+1
+00:00:00,350 --> 00:00:01,707
+BRAMBLE: Case open!
+
+2
+00:00:01,707 --> 00:00:04,945
+OTTO: Oh no! Pip's clue cards got shuffled!
+
+3
+00:00:05,145 --> 00:00:07,972
+IVY: Now we can't find the treasure.
+
+4
+00:00:08,272 --> 00:00:11,784
+Today's case: the shuffled clue cards.
+
+5
+00:00:12,184 --> 00:00:16,028
+OTTO: Easy! One is smallest. Thirty-one goes first!
+
+6
+00:00:16,228 --> 00:00:19,888
+IVY: Hmm. Thirty-one sounds like a big number.
+
+7
+00:00:20,088 --> 00:00:22,506
+OTTO: But one is the smallest!
+
+8
+00:00:22,906 --> 00:00:25,553
+Look at the tens first.
+
+9
+00:00:26,153 --> 00:00:29,275
+Fifteen and eighteen have one ten.
+
+10
+00:00:29,675 --> 00:00:33,679
+Twenty-three has two. Thirty-one has three.
+
+11
+00:00:34,079 --> 00:00:38,210
+Five is less than eight. So fifteen first.
+
+12
+00:00:38,810 --> 00:00:41,799
+It's A! Fifteen first.
+
+13
+00:00:41,999 --> 00:00:45,135
+OTTO: Oh! I looked at the ones first!
+
+14
+00:00:45,535 --> 00:00:46,927
+BRAMBLE: Case solved!
+
+15
+00:00:47,327 --> 00:00:52,040
+Say it with me. Look at the tens first.
+
+16
+00:00:52,440 --> 00:00:55,521
+Next case: the fair test.
+
