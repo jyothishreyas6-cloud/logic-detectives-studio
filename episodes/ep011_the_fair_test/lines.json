@@ -1,0 +1,220 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case open!"
+  },
+  {
+   "i": 1,
+   "who": "O",
+   "voice": "otto",
+   "text": "Yes! My paperclip plane flew the furthest!"
+  },
+  {
+   "i": 2,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Hey! That's not fair! You threw super hard!"
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Today's case: the fair test."
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Fair means the same for everyone."
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It's like a race at the school carnival."
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Everyone starts at the same line."
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Otto thinks paperclips make planes fly further."
+  },
+  {
+   "i": 8,
+   "who": "O",
+   "voice": "otto",
+   "text": "I added a paperclip. I used bigger paper."
+  },
+  {
+   "i": 9,
+   "who": "O",
+   "voice": "otto",
+   "text": "And I threw it super hard!"
+  },
+  {
+   "i": 10,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Hmm. So which one made it fly further?"
+  },
+  {
+   "i": 11,
+   "who": "O",
+   "voice": "otto",
+   "text": "Um... all of them?"
+  },
+  {
+   "i": 12,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's not guess. Let's test."
+  },
+  {
+   "i": 13,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Show me with your fingers. How many things changed?"
+  },
+  {
+   "i": 14,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Which test is fair?"
+  },
+  {
+   "i": 15,
+   "who": "N",
+   "voice": "narrator",
+   "text": "A. Change only the paperclip."
+  },
+  {
+   "i": 16,
+   "who": "N",
+   "voice": "narrator",
+   "text": "B. Change all three things."
+  },
+  {
+   "i": 17,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Pause and think."
+  },
+  {
+   "i": 18,
+   "who": "N",
+   "voice": "narrator",
+   "text": "A fair test changes only one thing."
+  },
+  {
+   "i": 19,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Test B changes three things. We can't tell which helped."
+  },
+  {
+   "i": 20,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Test A changes only the paperclip. So we can tell."
+  },
+  {
+   "i": 21,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It's A! Change only the paperclip."
+  },
+  {
+   "i": 22,
+   "who": "O",
+   "voice": "otto",
+   "text": "Oh! My big throw might have helped too!"
+  },
+  {
+   "i": 23,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's try test A. We'll measure."
+  },
+  {
+   "i": 24,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Two planes. Same paper. Same fold."
+  },
+  {
+   "i": 25,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Only one plane has a paperclip."
+  },
+  {
+   "i": 26,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Same start line. Same gentle throw."
+  },
+  {
+   "i": 27,
+   "who": "N",
+   "voice": "narrator",
+   "text": "No paperclip: four metres. Paperclip: five metres."
+  },
+  {
+   "i": 28,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Only the paperclip changed. So the paperclip helped!"
+  },
+  {
+   "i": 29,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case solved!"
+  },
+  {
+   "i": 30,
+   "who": "O",
+   "voice": "otto",
+   "text": "Next test: lucky socks and a cape!"
+  },
+  {
+   "i": 31,
+   "who": "I",
+   "voice": "ivy",
+   "text": "One thing at a time, Otto!"
+  },
+  {
+   "i": 32,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Remember. A fair test changes only one thing."
+  },
+  {
+   "i": 33,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Say it with me. A fair test changes only one thing."
+  },
+  {
+   "i": 34,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Try it at home. Fold two paper planes. Change only one thing."
+  },
+  {
+   "i": 35,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Next case: living or non-living?"
+  }
+ ]
+}
