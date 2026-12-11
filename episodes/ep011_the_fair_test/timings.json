@@ -1,0 +1,218 @@
+[
+ {
+  "who": "B",
+  "text": "Case open!",
+  "start": 0.35,
+  "end": 1.307
+ },
+ {
+  "who": "O",
+  "text": "Yes! My paperclip plane flew the furthest!",
+  "start": 1.707,
+  "end": 4.695
+ },
+ {
+  "who": "I",
+  "text": "Hey! That's not fair! You threw super hard!",
+  "start": 5.295,
+  "end": 8.604
+ },
+ {
+  "who": "N",
+  "text": "Today's case: the fair test.",
+  "start": 9.304,
+  "end": 11.813
+ },
+ {
+  "who": "N",
+  "text": "Fair means the same for everyone.",
+  "start": 12.513,
+  "end": 15.226
+ },
+ {
+  "who": "N",
+  "text": "It's like a race at the school carnival.",
+  "start": 15.826,
+  "end": 19.488
+ },
+ {
+  "who": "N",
+  "text": "Everyone starts at the same line.",
+  "start": 20.088,
+  "end": 22.785
+ },
+ {
+  "who": "N",
+  "text": "Otto thinks paperclips make planes fly further.",
+  "start": 23.785,
+  "end": 26.935
+ },
+ {
+  "who": "O",
+  "text": "I added a paperclip. I used bigger paper.",
+  "start": 27.535,
+  "end": 30.671
+ },
+ {
+  "who": "O",
+  "text": "And I threw it super hard!",
+  "start": 31.171,
+  "end": 33.555
+ },
+ {
+  "who": "I",
+  "text": "Hmm. So which one made it fly further?",
+  "start": 34.155,
+  "end": 37.383
+ },
+ {
+  "who": "O",
+  "text": "Um... all of them?",
+  "start": 37.983,
+  "end": 39.535
+ },
+ {
+  "who": "B",
+  "text": "Let's not guess. Let's test.",
+  "start": 40.335,
+  "end": 42.608
+ },
+ {
+  "who": "B",
+  "text": "Show me with your fingers. How many things changed?",
+  "start": 43.408,
+  "end": 47.498
+ },
+ {
+  "who": "B",
+  "text": "Which test is fair?",
+  "start": 50.998,
+  "end": 52.757
+ },
+ {
+  "who": "N",
+  "text": "A. Change only the paperclip.",
+  "start": 53.557,
+  "end": 56.358
+ },
+ {
+  "who": "N",
+  "text": "B. Change all three things.",
+  "start": 56.958,
+  "end": 59.445
+ },
+ {
+  "who": "N",
+  "text": "Pause and think.",
+  "start": 60.045,
+  "end": 61.558
+ },
+ {
+  "who": "N",
+  "text": "A fair test changes only one thing.",
+  "start": 66.558,
+  "end": 69.85
+ },
+ {
+  "who": "N",
+  "text": "Test B changes three things. We can't tell which helped.",
+  "start": 70.85,
+  "end": 75.383
+ },
+ {
+  "who": "N",
+  "text": "Test A changes only the paperclip. So we can tell.",
+  "start": 76.183,
+  "end": 80.876
+ },
+ {
+  "who": "N",
+  "text": "It's A! Change only the paperclip.",
+  "start": 81.876,
+  "end": 84.497
+ },
+ {
+  "who": "O",
+  "text": "Oh! My big throw might have helped too!",
+  "start": 85.097,
+  "end": 88.291
+ },
+ {
+  "who": "B",
+  "text": "Let's try test A. We'll measure.",
+  "start": 89.091,
+  "end": 92.304
+ },
+ {
+  "who": "N",
+  "text": "Two planes. Same paper. Same fold.",
+  "start": 92.904,
+  "end": 96.641
+ },
+ {
+  "who": "N",
+  "text": "Only one plane has a paperclip.",
+  "start": 97.241,
+  "end": 99.894
+ },
+ {
+  "who": "N",
+  "text": "Same start line. Same gentle throw.",
+  "start": 100.494,
+  "end": 103.368
+ },
+ {
+  "who": "N",
+  "text": "No paperclip: four metres. Paperclip: five metres.",
+  "start": 106.768,
+  "end": 111.82
+ },
+ {
+  "who": "I",
+  "text": "Only the paperclip changed. So the paperclip helped!",
+  "start": 112.62,
+  "end": 116.151
+ },
+ {
+  "who": "B",
+  "text": "Case solved!",
+  "start": 116.951,
+  "end": 117.94
+ },
+ {
+  "who": "O",
+  "text": "Next test: lucky socks and a cape!",
+  "start": 119.84,
+  "end": 122.557
+ },
+ {
+  "who": "I",
+  "text": "One thing at a time, Otto!",
+  "start": 123.057,
+  "end": 126.066
+ },
+ {
+  "who": "N",
+  "text": "Remember. A fair test changes only one thing.",
+  "start": 126.866,
+  "end": 130.544
+ },
+ {
+  "who": "N",
+  "text": "Say it with me. A fair test changes only one thing.",
+  "start": 131.444,
+  "end": 136.163
+ },
+ {
+  "who": "N",
+  "text": "Try it at home. Fold two paper planes. Change only one thing.",
+  "start": 138.363,
+  "end": 143.963
+ },
+ {
+  "who": "N",
+  "text": "Next case: living or non-living?",
+  "start": 144.863,
+  "end": 147.473
+ }
+]

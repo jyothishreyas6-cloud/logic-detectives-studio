@@ -1,0 +1,56 @@
+1
+00:00:00,350 --> 00:00:01,707
+BRAMBLE: Case open!
+
+2
+00:00:01,707 --> 00:00:05,095
+OTTO: Yes! My paperclip plane flew the furthest!
+
+3
+00:00:05,295 --> 00:00:09,004
+IVY: Hey! That's not fair! You threw super hard!
+
+4
+00:00:09,304 --> 00:00:12,213
+Today's case: the fair test.
+
+5
+00:00:12,613 --> 00:00:17,546
+Test B changes three things. We can't tell which helped.
+
+6
+00:00:17,946 --> 00:00:23,039
+Test A changes only the paperclip. So we can tell.
+
+7
+00:00:23,639 --> 00:00:26,660
+It's A! Change only the paperclip.
+
+8
+00:00:27,060 --> 00:00:30,113
+Only one plane has a paperclip.
+
+9
+00:00:30,313 --> 00:00:33,587
+Same start line. Same gentle throw.
+
+10
+00:00:36,587 --> 00:00:42,039
+No paperclip: four metres. Paperclip: five metres.
+
+11
+00:00:42,439 --> 00:00:46,370
+IVY: Only the paperclip changed. So the paperclip helped!
+
+12
+00:00:46,770 --> 00:00:48,159
+BRAMBLE: Case solved!
+
+13
+00:00:48,559 --> 00:00:53,678
+Say it with me. A fair test changes only one thing.
+
+14
+00:00:54,078 --> 00:00:57,088
+Next case: living or non-living?
+

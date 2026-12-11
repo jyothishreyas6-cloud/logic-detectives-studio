@@ -11,7 +11,7 @@ paperclip: 4 m. Paperclip: 5 m. Funny moment: Otto wants to test lucky socks and
 next ("One thing at a time, Otto!").
 
 True sizes: squirrel sitting 20 cm, hedgehog 12 cm tall and 20 cm long (K = 16 px per cm,
-foreground). The hall floor is drawn in perspective (600 px per metre at the camera plane,
+foreground). The hall floor is drawn in perspective (800 px per metre at the camera plane,
 shrinking with distance), so planes far down the hall are small. A dart folded from A4 is
 about 28 cm long; from A5 about 20 cm. A standard paperclip is about 3 cm.
 """
@@ -34,7 +34,7 @@ OTTO_X, BR_X, IVY_X = 215, 540, 865
 GREEN = "#6E8460"
 
 # hall floor perspective: d metres from the camera plane, u metres across (0 = lane middle)
-Y_H, Y0, D0, S0 = 430, 1560, 2.5, 600
+Y_H, Y0, D0, S0 = 123, 1462, 6.0, 800
 START_D = 0.6                  # the blue start line
 
 
@@ -48,9 +48,10 @@ def P(x_m, u, h=0.0):
     return 540 + u * S0 * f, Y_H + (Y0 - Y_H) * f - h * S0 * f, f
 
 
-OTTO_PLANE = (6.0, 0.5, 0.28)      # x metres, u, length metres (A4 dart, paperclip)
-IVY_PLANE = (3.0, -0.45, 0.20)     # A5 dart, no paperclip
-TEST = [(-0.25, 4.0, False), (0.25, 5.0, True)]   # (u, lands at x metres, paperclip)
+OTTO_PLANE = (6.0, -0.15, 0.28)      # x metres, u, length metres (A4 dart, paperclip)
+IVY_PLANE = (3.0, -0.3, 0.20)     # A5 dart, no paperclip
+TEST = [(-0.05, 4.0, False), (0.4, 5.0, True)]    # (u, lands at x metres, paperclip)
+TEST_START = [-0.15, 0.15]                          # u on the start line
 
 
 CASE_NO = 11
@@ -101,7 +102,7 @@ STRIP_HIDDEN = {3, 29, 32}
 CHILD_TURN = 33
 STAMP_LINE = 29
 OPEN_LINE = 0
-CUT = [(0, 3), (18, 21), (24, 29), (33, 33), (35, 35)]
+CUT = [(0, 3), (19, 21), (25, 29), (33, 33), (35, 35)]
 
 
 # ---------------------------------------------------------------- props
@@ -197,15 +198,15 @@ def flag(ctx, x_m, u, label, col, a):
     if a <= 0:
         return
     x, y, f = P(x_m, u)
-    x += 60 * f / 0.35
-    hgt = 150 * f / 0.35
+    x += 50 * f / 0.55
+    hgt = 90 * f / 0.55
     ctx.set_line_width(4)
     src(ctx, "#6B5A48", a)
     ctx.move_to(x, y)
     ctx.line_to(x, y - hgt)
     ctx.stroke()
-    rrect(ctx, x, y - hgt, 112, 56, 10, col, a)
-    text(ctx, label, x + 56, y - hgt + 29, 36, "#FFFFFF", a)
+    rrect(ctx, x, y - hgt, 92, 46, 9, col, a)
+    text(ctx, label, x + 46, y - hgt + 24, 30, "#FFFFFF", a)
 
 
 # ---------------------------------------------------------------- background
@@ -240,10 +241,6 @@ def hall(ctx, T, ep):
     ctx.move_to(0, 300)
     ctx.line_to(W, 300)
     ctx.stroke()
-    # banner
-    rrect(ctx, 240, 380, 600, 120, 18, "#FBF1DC")
-    rrect(ctx, 240, 380, 600, 120, 18, "#E1B54F", 0.0)
-    text(ctx, "Paper Plane Day", 540, 442, 60, "#9C7429")
     # timber floor in perspective
     yb = Y_H + (Y0 - Y_H) * f_d(10.0)
     rrect(ctx, 0, yb - 14, W, 14, 0, "#9C8468")
@@ -257,7 +254,7 @@ def hall(ctx, T, ep):
     src(ctx, "#B88A58", 0.7)
     for k in range(-12, 13):
         x_far = 540 + k * 0.45 * S0 * f_d(10.0)
-        x_near = 540 + k * 0.45 * S0 * f_d(-1.6)
+        x_near = 540 + k * 0.45 * S0 * f_d(-3.0)
         ctx.move_to(x_far, yb)
         ctx.line_to(x_near, 1920)
         ctx.stroke()
@@ -271,27 +268,27 @@ def hall(ctx, T, ep):
     ctx.stroke()
     # distance tape every metre down the left of the lane
     for m in range(1, 7):
-        x0, y, f = P(m, -1.05)
-        x1, _, _ = P(m, -0.75)
+        x0, y, f = P(m, -0.58)
+        x1, _, _ = P(m, -0.42)
         ctx.set_line_width(max(3, 12 * f))
         src(ctx, "#F3E7C9")
         ctx.move_to(x0, y)
         ctx.line_to(x1, y)
         ctx.stroke()
-        xt, _, _ = P(m, -1.32)
-        text(ctx, f"{m} m", xt, y, 70 * f, "#6B5A48")
+        xt, _, _ = P(m, -0.74)
+        text(ctx, f"{m} m", xt, y, 52 * f, "#6B5A48")
 
 
 # ---------------------------------------------------------------- flights
 def flight(ep, T, k):
-    """Test plane k: (x metres, height metres, a) at time T."""
+    """Test plane k: (x metres, u, height metres) at time T."""
     u, land, clip = TEST[k]
     t0 = ep.e(26) + 0.2 + k * 1.7
     p = prog(T, t0, t0 + 1.4)
     if p <= 0:
-        return 0.0, 0.0
+        return 0.0, TEST_START[k], 0.0
     q = ease(p) if p < 1 else 1.0
-    return land * q, 0.45 * math.sin(math.pi * q) * (1 - 0.3 * q)
+    return land * q, lerp(TEST_START[k], u, q), 0.45 * math.sin(math.pi * q) * (1 - 0.3 * q)
 
 
 def scene(ctx, ep, T):
@@ -304,10 +301,8 @@ def scene(ctx, ep, T):
     a = prog(T, S(24), S(24) + 0.5)
     if a > 0:
         for k, (u, land, clip) in enumerate(TEST):
-            x_m, h = flight(ep, T, k)
-            ca = a if clip else a
-            show_clip = clip and T >= S(25)
-            plane_at(ctx, x_m, u, 0.20, ca, show_clip, "#5F7FA0", h)
+            x_m, uu, h = flight(ep, T, k)
+            plane_at(ctx, x_m, uu, 0.20, a, clip and T >= S(25), "#5F7FA0", h)
         b = prog(T, word_t(ep, 27, 2, 7), word_t(ep, 27, 2, 7) + 0.3)
         flag(ctx, TEST[0][1], TEST[0][0], "4 m", GREEN, b * window(T, S(27), ep.total - 1.2, 0.3, 0.4))
         b = prog(T, word_t(ep, 27, 6, 7), word_t(ep, 27, 6, 7) + 0.3)
@@ -326,14 +321,13 @@ def word_t(ep, i, j, n):
 def cues(ep):
     ox, oy, _ = P(OTTO_PLANE[0], OTTO_PLANE[1])
     ix, iy, _ = P(IVY_PLANE[0], IVY_PLANE[1])
-    tx, ty, _ = P(4.5, 0.0)
+    tx, ty, _ = P(4.5, 0.17)
     return [
         ("ring", ep.s(1) - 0.1, ep.e(2) + 0.5, (ox + ix) / 2, (oy + iy) / 2 - 10, 190, 120),
         ("lens", ep.s(8) - 0.1, ep.e(8) + 0.4, ox, oy - 20, 790, 1090, 120, 3.0),
         ("zoom", ep.s(10) - 0.2, ep.e(11) + 0.5, 540, 1300, 1.1),
         ("zoom", ep.e(26) - 0.2, ep.e(27) + 0.6, 540, 1000, 1.12),
-        ("ring", ep.s(28) - 0.1, ep.e(28) + 0.4, tx, ty - 10, 150, 90),
-        ("zoom", ep.s(30) - 0.4, ep.e(31) + 0.6, 540, 1350, 1.12),
+        ("ring", ep.s(28) - 0.1, ep.e(28) + 0.4, tx, ty - 20, 200, 85),
     ]
 
 
@@ -539,7 +533,7 @@ def cards(ctx, ep, T):
         card(ctx, 70, 150, 450, 300, aA2)
         ellipse(ctx, 134, 210, 38, 38, OCHRE, aA2)
         text(ctx, "A", 134, 212, 48, "#FFFFFF", aA2)
-        paperclip_icon(ctx, 400, 230, 80, aA2)
+        paperclip_icon(ctx, 250, 212, 70, aA2)
         text(ctx, "Only the", 295, 320, 60, INK, aA2)
         text(ctx, "paperclip", 295, 392, 60, INK, aA2)
         card(ctx, 560, 150, 450, 300, aB)
