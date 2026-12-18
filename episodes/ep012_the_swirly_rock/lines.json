@@ -1,0 +1,202 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case open!"
+  },
+  {
+   "i": 1,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Hey! That's not fair! Our lettuce got nibbled!"
+  },
+  {
+   "i": 2,
+   "who": "O",
+   "voice": "otto",
+   "text": "Not me! There are only rocks here!"
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Today's case: living or non-living?"
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Living means it is alive."
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Living things grow and need food."
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Like you! You eat Vegemite toast. You grow!"
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "voice": "narrator",
+   "text": "A rock is non-living. It never eats."
+  },
+  {
+   "i": 8,
+   "who": "O",
+   "voice": "otto",
+   "text": "See? Just two rocks. Rocks can't eat!"
+  },
+  {
+   "i": 9,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Hmm. This rock has a swirly pattern."
+  },
+  {
+   "i": 10,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's not guess. Let's test."
+  },
+  {
+   "i": 11,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Can you point? Which rock might be living?"
+  },
+  {
+   "i": 12,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Which one ate the lettuce?"
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "voice": "narrator",
+   "text": "A. The grey rock."
+  },
+  {
+   "i": 14,
+   "who": "N",
+   "voice": "narrator",
+   "text": "B. The brown rock."
+  },
+  {
+   "i": 15,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Pause and think."
+  },
+  {
+   "i": 16,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's give each rock a lettuce leaf."
+  },
+  {
+   "i": 17,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Now we wait. We watch very quietly."
+  },
+  {
+   "i": 18,
+   "who": "N",
+   "voice": "narrator",
+   "text": "The grey rock stays still. It can't eat."
+  },
+  {
+   "i": 19,
+   "who": "N",
+   "voice": "narrator",
+   "text": "The brown rock moves! Out come feelers!"
+  },
+  {
+   "i": 20,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It's B! It's a snail!"
+  },
+  {
+   "i": 21,
+   "who": "O",
+   "voice": "otto",
+   "text": "Oh! It's not a rock at all!"
+  },
+  {
+   "i": 22,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's check our list."
+  },
+  {
+   "i": 23,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Does it eat? Snail, yes. Rock, no."
+  },
+  {
+   "i": 24,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Does it grow? Snail, yes. Rock, no."
+  },
+  {
+   "i": 25,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Living things grow and need food."
+  },
+  {
+   "i": 26,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case solved!"
+  },
+  {
+   "i": 27,
+   "who": "O",
+   "voice": "otto",
+   "text": "Here, rock. Have some lettuce too!"
+  },
+  {
+   "i": 28,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Otto! Rocks don't get hungry!"
+  },
+  {
+   "i": 29,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Remember. Living things grow and need food."
+  },
+  {
+   "i": 30,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Say it with me. Living things grow and need food."
+  },
+  {
+   "i": 31,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Try it at home. Find one living thing. Find one non-living thing."
+  },
+  {
+   "i": 32,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Next case: what's in the mystery box?"
+  }
+ ]
+}
