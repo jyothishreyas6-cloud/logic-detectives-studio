@@ -49,33 +49,33 @@ SENTENCE_LIMIT = 8
 LINES = [
     Line("B", "Case open!", gap=0.4),                                          # 0
     Line("I", "Hey! That's not fair! Our lettuce got nibbled!", gap=0.6),      # 1
-    Line("O", "Not me! There are only rocks here!", gap=0.7),                  # 2
-    Line("N", "Today's case: living or non-living?", gap=0.7),                 # 3
+    Line("O", "Not me! There are only rocks here!", gap=0.6),                  # 2
+    Line("N", "Today's case: living or non-living?", gap=0.6),                 # 3
     Line("N", "Living means it is alive.", gap=0.6),                           # 4
-    Line("N", "Living things grow and need food.", gap=0.7),                   # 5
-    Line("N", "Like you! You eat Vegemite toast. You grow!", gap=0.7),         # 6
-    Line("N", "A rock is non-living. It never eats.", gap=1.0),                # 7
+    Line("N", "Living things grow and need food.", gap=0.6),                   # 5
+    Line("N", "Like you! You eat Vegemite toast. You grow!", gap=0.6),         # 6
+    Line("N", "A rock is non-living. It never eats.", gap=0.8),                # 7
     Line("O", "See? Just two rocks. Rocks can't eat!", gap=0.6),               # 8
-    Line("I", "Hmm. This rock has a swirly pattern.", gap=0.8),                # 9
-    Line("B", "Let's not guess. Let's test.", gap=0.8),                        # 10
-    Line("B", "Can you point? Which rock might be living?", gap=3.5),          # 11
-    Line("B", "Which one ate the lettuce?", gap=0.8),                          # 12
+    Line("I", "Hmm. This rock has a swirly pattern.", gap=0.6),                # 9
+    Line("B", "Let's not guess. Let's test.", gap=0.6),                        # 10
+    Line("B", "Can you point? Which rock might be living?", gap=3.0),          # 11
+    Line("B", "Which one ate the lettuce?", gap=0.6),                          # 12
     Line("N", "A. The grey rock.", gap=0.6),                                   # 13
     Line("N", "B. The brown rock.", gap=0.6),                                  # 14
     Line("N", "Pause and think.", gap=5.0),                                    # 15
-    Line("B", "Let's give each rock a lettuce leaf.", gap=0.7),                # 16
-    Line("N", "Now we wait. We watch very quietly.", gap=3.2),                 # 17
-    Line("N", "The grey rock stays still. It can't eat.", gap=0.8),            # 18
-    Line("N", "The brown rock moves! Out come feelers!", gap=0.8),             # 19
+    Line("B", "Let's give each rock a lettuce leaf.", gap=0.6),                # 16
+    Line("N", "Now we wait. We watch very quietly.", gap=2.6),                 # 17
+    Line("N", "The grey rock stays still. It can't eat.", gap=0.6),            # 18
+    Line("N", "The brown rock moves! Out come feelers!", gap=0.6),             # 19
     Line("N", "It's B! It's a snail!", gap=0.6),                               # 20
-    Line("O", "Oh! It's not a rock at all!", gap=0.8),                         # 21
+    Line("O", "Oh! It's not a rock at all!", gap=0.6),                         # 21
     Line("B", "Let's check our list.", gap=0.6),                               # 22
-    Line("N", "Does it eat? Snail, yes. Rock, no.", gap=0.8),                  # 23
-    Line("N", "Does it grow? Snail, yes. Rock, no.", gap=0.8),                 # 24
-    Line("I", "Living things grow and need food.", gap=0.8),                   # 25
-    Line("B", "Case solved!", gap=1.9),                                        # 26
+    Line("N", "Does it eat? Snail, yes. Rock, no.", gap=0.6),                  # 23
+    Line("N", "Does it grow? Snail, yes. Rock, no.", gap=0.6),                 # 24
+    Line("I", "Living things grow and need food.", gap=0.6),                   # 25
+    Line("B", "Case solved!", gap=1.7),                                        # 26
     Line("O", "Here, rock. Have some lettuce too!", gap=0.5),                  # 27
-    Line("I", "Otto! Rocks don't get hungry!", gap=0.8),                       # 28
+    Line("I", "Otto! Rocks don't get hungry!", gap=0.6),                       # 28
     Line("N", "Remember. Living things grow and need food.", gap=0.9),         # 29
     Line("N", "Say it with me. Living things grow and need food.", gap=2.2),   # 30
     Line("N", "Try it at home. Find one living thing. Find one non-living thing.", gap=0.9),  # 31
@@ -216,13 +216,13 @@ def lettuce(ctx, x, y, a=1.0):
     """A cos lettuce about 25 cm tall growing in the bed, with nibbled holes."""
     k = K * NEARM
     rig.soft_shadow(ctx, x, y + 4, 9 * k, 1.2 * k, 0.25 * a)
-    for dx, rot, L, col in ((-4.5, -0.9, 15, "#7FA36A"), (4.5, 0.9 - math.pi, 15, "#7FA36A"),
-                            (-2.5, -1.25, 20, "#8DB872"), (2.5, 1.25 - math.pi, 20, "#8DB872"),
+    for dx, rot, L, col in ((-3.0, 0.75 - math.pi, 15, "#7FA36A"), (3.0, -0.75, 15, "#7FA36A"),
+                            (-1.5, 1.1 - math.pi, 20, "#8DB872"), (1.5, -1.1, 20, "#8DB872"),
                             (0, -math.pi / 2, 23, "#A3C28A")):
         ctx.save()
         ctx.translate(x + dx * k, y - 1.0 * k)
         ctx.rotate(rot)
-        leaf(ctx, L * k / 2, 0, L * k, a, 0, 3 if L == 20 and dx > 0 else 0, col)
+        leaf(ctx, L * k / 2, 0, L * k, a, 0, 3 if L == 15 and dx > 0 else 0, col)
         ctx.restore()
 
 
@@ -258,8 +258,8 @@ def kitchen_garden(ctx, T, ep):
     rrect(ctx, 614, 374, 312, 202, 6, "#BFD6E0")
     rrect(ctx, 767, 374, 6, 202, 0, "#E9E2D4")
     # a little painted sign
-    rrect(ctx, 120, 390, 380, 120, 14, "#F2E6CC")
-    text(ctx, "Kitchen Garden", 310, 450, 44, "#6E8460")
+    rrect(ctx, 130, 615, 360, 84, 14, "#F2E6CC")
+    text(ctx, "Kitchen Garden", 310, 658, 40, "#6E8460")
     # wet lawn and paving
     g = cairo.LinearGradient(0, 720, 0, 1920)
     g.add_color_stop_rgb(0, *R.rgb("#9DB77F"))
@@ -336,8 +336,8 @@ def cues(ep):
         ("ring", ep.s(1) - 0.1, ep.e(1) + 0.5, LET_X + 60, SOIL_Y - 170, 210, 200),
         ("ring", ep.s(8) - 0.1, ep.e(8) + 0.4, (ROCK_X + SNAIL_X) / 2, sy, 380, 80),
         ("lens", ep.s(9) - 0.1, ep.e(9) + 0.5, SNAIL_X, sy, 790, 900, 120, 3.0),
-        ("zoom", ep.e(17) - 0.2, ep.e(19) + 0.6, SNAIL_X, SOIL_Y - 60, 1.2),
-        ("zoom", ep.s(23) - 0.4, ep.e(24) + 0.4, 540, 900, 1.08),
+        ("zoom", ep.e(17) - 0.2, ep.s(19) - 0.1, SNAIL_X - 60, SOIL_Y - 60, 1.2),
+        ("lens", ep.s(19), ep.e(21) + 0.4, SNAIL_X + 45, SOIL_Y - 28, 700, 860, 150, 3.0),
     ]
 
 
@@ -484,10 +484,12 @@ def cards(ctx, ep, T):
     if a > 0:
         card(ctx, 70, 140, 940, 420, a)
         text(ctx, "Living = alive", W / 2, 205, 56, "#9C7429", a)
-        b = a * prog(T, word_t(ep, 6, 5, 8), word_t(ep, 6, 5, 8) + 0.3)
-        toast(ctx, 250, 400, b)
-        b = a * prog(T, word_t(ep, 6, 7, 8), word_t(ep, 6, 7, 8) + 0.3)
-        grow_arrow(ctx, 460, 400, b)
+        b = a * prog(T, word_t(ep, 5, 2, 6), word_t(ep, 5, 2, 6) + 0.3)
+        grow_arrow(ctx, 230, 400, b)
+        text(ctx, "grow", 230, 505, 40, GREEN, b)
+        b = a * prog(T, word_t(ep, 5, 5, 6), word_t(ep, 5, 5, 6) + 0.3)
+        toast(ctx, 440, 390, b)
+        text(ctx, "food", 440, 505, 40, "#9C7429", b)
         c = a * prog(T, S(7) - 0.1, S(7) + 0.3)
         rrect(ctx, 590, 290, 4, 220, 0, "#E3D6BF", c)
         pebble(ctx, 800, 450, c, k2)
@@ -537,10 +539,10 @@ def cards(ctx, ep, T):
     a = window(T, S(22) - 0.2, E(25) + 0.8)
     if a > 0:
         card(ctx, 70, 130, 940, 470, a)
-        snail(ctx, 640, 240, a, 1.0, 1, k2)
-        pebble(ctx, 880, 240, a, k2)
+        snail(ctx, 660, 300, a, 0.6, -1, k2)
+        pebble(ctx, 880, 300, a, k2)
         for r_, (q, li) in enumerate((("Eats?", 23), ("Grows?", 24))):
-            y = 360 + r_ * 130
+            y = 395 + r_ * 125
             b = a * prog(T, S(li) - 0.2, S(li) + 0.2)
             rrect(ctx, 100, y - 55, 880, 110, 24, "#FBF1DC", b)
             text(ctx, q, 260, y, 58, INK, b)
@@ -555,7 +557,7 @@ def cards(ctx, ep, T):
         r1 = ra * prog(T, S(29) + 0.3, S(29) + 0.9)
         rrect(ctx, 100, 300, 880, 340, 36, "#FFFFFF", 0.95 * r1)
         ctx.push_group()
-        snail(ctx, 360, 450, 1.0, 1.0, 1, k2)
+        snail(ctx, 400, 460, 1.0, 1.0, -1, k2)
         grow_arrow(ctx, 560, 400, 1.0)
         toast(ctx, 750, 400, 1.0)
         text(ctx, "Living things grow", W / 2, 540, 56, INK)

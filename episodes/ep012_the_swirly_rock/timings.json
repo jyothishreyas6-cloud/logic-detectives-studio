@@ -1,0 +1,200 @@
+[
+ {
+  "who": "B",
+  "text": "Case open!",
+  "start": 0.35,
+  "end": 1.279
+ },
+ {
+  "who": "I",
+  "text": "Hey! That's not fair! Our lettuce got nibbled!",
+  "start": 1.679,
+  "end": 4.973
+ },
+ {
+  "who": "O",
+  "text": "Not me! There are only rocks here!",
+  "start": 5.573,
+  "end": 8.32
+ },
+ {
+  "who": "N",
+  "text": "Today's case: living or non-living?",
+  "start": 8.92,
+  "end": 11.854
+ },
+ {
+  "who": "N",
+  "text": "Living means it is alive.",
+  "start": 12.454,
+  "end": 14.715
+ },
+ {
+  "who": "N",
+  "text": "Living things grow and need food.",
+  "start": 15.315,
+  "end": 18.187
+ },
+ {
+  "who": "N",
+  "text": "Like you! You eat Vegemite toast. You grow!",
+  "start": 18.787,
+  "end": 22.223
+ },
+ {
+  "who": "N",
+  "text": "A rock is non-living. It never eats.",
+  "start": 22.823,
+  "end": 26.383
+ },
+ {
+  "who": "O",
+  "text": "See? Just two rocks. Rocks can't eat!",
+  "start": 27.183,
+  "end": 29.978
+ },
+ {
+  "who": "I",
+  "text": "Hmm. This rock has a swirly pattern.",
+  "start": 30.578,
+  "end": 33.439
+ },
+ {
+  "who": "B",
+  "text": "Let's not guess. Let's test.",
+  "start": 34.039,
+  "end": 36.241
+ },
+ {
+  "who": "B",
+  "text": "Can you point? Which rock might be living?",
+  "start": 36.841,
+  "end": 40.361
+ },
+ {
+  "who": "B",
+  "text": "Which one ate the lettuce?",
+  "start": 43.361,
+  "end": 45.446
+ },
+ {
+  "who": "N",
+  "text": "A. The grey rock.",
+  "start": 46.046,
+  "end": 48.149
+ },
+ {
+  "who": "N",
+  "text": "B. The brown rock.",
+  "start": 48.749,
+  "end": 51.123
+ },
+ {
+  "who": "N",
+  "text": "Pause and think.",
+  "start": 51.723,
+  "end": 53.547
+ },
+ {
+  "who": "B",
+  "text": "Let's give each rock a lettuce leaf.",
+  "start": 58.547,
+  "end": 61.677
+ },
+ {
+  "who": "N",
+  "text": "Now we wait. We watch very quietly.",
+  "start": 62.277,
+  "end": 66.259
+ },
+ {
+  "who": "N",
+  "text": "The grey rock stays still. It can't eat.",
+  "start": 68.859,
+  "end": 72.902
+ },
+ {
+  "who": "N",
+  "text": "The brown rock moves! Out come feelers!",
+  "start": 73.502,
+  "end": 77.117
+ },
+ {
+  "who": "N",
+  "text": "It's B! It's a snail!",
+  "start": 77.717,
+  "end": 79.926
+ },
+ {
+  "who": "O",
+  "text": "Oh! It's not a rock at all!",
+  "start": 80.526,
+  "end": 83.312
+ },
+ {
+  "who": "B",
+  "text": "Let's check our list.",
+  "start": 83.912,
+  "end": 85.775
+ },
+ {
+  "who": "N",
+  "text": "Does it eat? Snail, yes. Rock, no.",
+  "start": 86.375,
+  "end": 91.021
+ },
+ {
+  "who": "N",
+  "text": "Does it grow? Snail, yes. Rock, no.",
+  "start": 91.621,
+  "end": 95.201
+ },
+ {
+  "who": "I",
+  "text": "Living things grow and need food.",
+  "start": 95.801,
+  "end": 98.237
+ },
+ {
+  "who": "B",
+  "text": "Case solved!",
+  "start": 98.837,
+  "end": 99.733
+ },
+ {
+  "who": "O",
+  "text": "Here, rock. Have some lettuce too!",
+  "start": 101.433,
+  "end": 103.898
+ },
+ {
+  "who": "I",
+  "text": "Otto! Rocks don't get hungry!",
+  "start": 104.398,
+  "end": 106.641
+ },
+ {
+  "who": "N",
+  "text": "Remember. Living things grow and need food.",
+  "start": 107.241,
+  "end": 110.87
+ },
+ {
+  "who": "N",
+  "text": "Say it with me. Living things grow and need food.",
+  "start": 111.77,
+  "end": 116.609
+ },
+ {
+  "who": "N",
+  "text": "Try it at home. Find one living thing. Find one non-living thing.",
+  "start": 118.809,
+  "end": 124.482
+ },
+ {
+  "who": "N",
+  "text": "Next case: what's in the mystery box?",
+  "start": 125.382,
+  "end": 128.477
+ }
+]
