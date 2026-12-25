@@ -1,0 +1,209 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case open!"
+  },
+  {
+   "i": 1,
+   "who": "O",
+   "voice": "otto",
+   "text": "Hey! That's not fair! We can't peek!"
+  },
+  {
+   "i": 2,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Pip's note says no peeking!"
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Today's case: what's in the mystery box?"
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "voice": "narrator",
+   "text": "We can use our senses."
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Senses are how we notice things."
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "voice": "narrator",
+   "text": "We look, listen, touch and smell."
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It's like a sausage sizzle! You smell it first!"
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "voice": "narrator",
+   "text": "We never taste mystery things."
+  },
+  {
+   "i": 9,
+   "who": "O",
+   "voice": "otto",
+   "text": "It's a cricket ball! I just know it!"
+  },
+  {
+   "i": 10,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Hmm. Did you hear a rattle?"
+  },
+  {
+   "i": 11,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's not guess. Let's test."
+  },
+  {
+   "i": 12,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Can you point to your ears and nose?"
+  },
+  {
+   "i": 13,
+   "who": "B",
+   "voice": "bramble",
+   "text": "What do you think is inside?"
+  },
+  {
+   "i": 14,
+   "who": "N",
+   "voice": "narrator",
+   "text": "A. A cricket ball."
+  },
+  {
+   "i": 15,
+   "who": "N",
+   "voice": "narrator",
+   "text": "B. Some macadamia nuts."
+  },
+  {
+   "i": 16,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Pause and think."
+  },
+  {
+   "i": 17,
+   "who": "B",
+   "voice": "bramble",
+   "text": "First, we listen. Shake, shake!"
+  },
+  {
+   "i": 18,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Rattle, rattle! Lots of little things."
+  },
+  {
+   "i": 19,
+   "who": "N",
+   "voice": "narrator",
+   "text": "One ball would just go thud."
+  },
+  {
+   "i": 20,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Next, we smell. Sniff, sniff."
+  },
+  {
+   "i": 21,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It smells nutty! Not like leather."
+  },
+  {
+   "i": 22,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It's B! Macadamia nuts!"
+  },
+  {
+   "i": 23,
+   "who": "O",
+   "voice": "otto",
+   "text": "Oh! Not a cricket ball at all!"
+  },
+  {
+   "i": 24,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's tip them out and look."
+  },
+  {
+   "i": 25,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Look! Six little macadamia nuts!"
+  },
+  {
+   "i": 26,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Use your senses to find clues."
+  },
+  {
+   "i": 27,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case solved!"
+  },
+  {
+   "i": 28,
+   "who": "O",
+   "voice": "otto",
+   "text": "Yum! Can I eat the clues?"
+  },
+  {
+   "i": 29,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Otto! Clues aren't snacks!"
+  },
+  {
+   "i": 30,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Remember. Use your senses to find clues."
+  },
+  {
+   "i": 31,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Say it with me. Use your senses to find clues."
+  },
+  {
+   "i": 32,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Try it at home. Hide a toy in a sock. Shake it. Feel it. Guess!"
+  },
+  {
+   "i": 33,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Next case: un, re and dis change words.",
+   "say": "Next case: un, ree, and dis, change words."
+  }
+ ]
+}
