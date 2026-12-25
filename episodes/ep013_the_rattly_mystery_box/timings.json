@@ -1,0 +1,206 @@
+[
+ {
+  "who": "B",
+  "text": "Case open!",
+  "start": 0.35,
+  "end": 1.3
+ },
+ {
+  "who": "O",
+  "text": "Hey! That's not fair! We can't peek!",
+  "start": 1.7,
+  "end": 4.46
+ },
+ {
+  "who": "I",
+  "text": "Pip's note says no peeking!",
+  "start": 5.06,
+  "end": 7.165
+ },
+ {
+  "who": "N",
+  "text": "Today's case: what's in the mystery box?",
+  "start": 7.765,
+  "end": 10.874
+ },
+ {
+  "who": "N",
+  "text": "We can use our senses.",
+  "start": 11.474,
+  "end": 14.101
+ },
+ {
+  "who": "N",
+  "text": "Senses are how we notice things.",
+  "start": 14.701,
+  "end": 17.28
+ },
+ {
+  "who": "N",
+  "text": "We look, listen, touch and smell.",
+  "start": 17.88,
+  "end": 20.58
+ },
+ {
+  "who": "N",
+  "text": "It's like a sausage sizzle! You smell it first!",
+  "start": 21.18,
+  "end": 25.127
+ },
+ {
+  "who": "N",
+  "text": "We never taste mystery things.",
+  "start": 25.727,
+  "end": 27.95
+ },
+ {
+  "who": "O",
+  "text": "It's a cricket ball! I just know it!",
+  "start": 28.75,
+  "end": 31.617
+ },
+ {
+  "who": "I",
+  "text": "Hmm. Did you hear a rattle?",
+  "start": 32.217,
+  "end": 34.691
+ },
+ {
+  "who": "B",
+  "text": "Let's not guess. Let's test.",
+  "start": 35.291,
+  "end": 37.792
+ },
+ {
+  "who": "B",
+  "text": "Can you point to your ears and nose?",
+  "start": 38.392,
+  "end": 41.313
+ },
+ {
+  "who": "B",
+  "text": "What do you think is inside?",
+  "start": 44.313,
+  "end": 46.721
+ },
+ {
+  "who": "N",
+  "text": "A. A cricket ball.",
+  "start": 47.321,
+  "end": 49.706
+ },
+ {
+  "who": "N",
+  "text": "B. Some macadamia nuts.",
+  "start": 50.306,
+  "end": 53.31
+ },
+ {
+  "who": "N",
+  "text": "Pause and think.",
+  "start": 53.91,
+  "end": 55.229
+ },
+ {
+  "who": "B",
+  "text": "First, we listen. Shake, shake!",
+  "start": 60.229,
+  "end": 63.08
+ },
+ {
+  "who": "N",
+  "text": "Rattle, rattle! Lots of little things.",
+  "start": 64.28,
+  "end": 67.166
+ },
+ {
+  "who": "N",
+  "text": "One ball would just go thud.",
+  "start": 67.766,
+  "end": 70.572
+ },
+ {
+  "who": "B",
+  "text": "Next, we smell. Sniff, sniff.",
+  "start": 71.372,
+  "end": 74.173
+ },
+ {
+  "who": "N",
+  "text": "It smells nutty! Not like leather.",
+  "start": 75.173,
+  "end": 77.964
+ },
+ {
+  "who": "N",
+  "text": "It's B! Macadamia nuts!",
+  "start": 78.564,
+  "end": 80.345
+ },
+ {
+  "who": "O",
+  "text": "Oh! Not a cricket ball at all!",
+  "start": 80.945,
+  "end": 84.306
+ },
+ {
+  "who": "B",
+  "text": "Let's tip them out and look.",
+  "start": 84.906,
+  "end": 87.474
+ },
+ {
+  "who": "N",
+  "text": "Look! Six little macadamia nuts!",
+  "start": 88.874,
+  "end": 91.936
+ },
+ {
+  "who": "I",
+  "text": "Use your senses to find clues.",
+  "start": 92.536,
+  "end": 94.999
+ },
+ {
+  "who": "B",
+  "text": "Case solved!",
+  "start": 95.599,
+  "end": 96.744
+ },
+ {
+  "who": "O",
+  "text": "Yum! Can I eat the clues?",
+  "start": 98.444,
+  "end": 100.816
+ },
+ {
+  "who": "I",
+  "text": "Otto! Clues aren't snacks!",
+  "start": 101.316,
+  "end": 103.622
+ },
+ {
+  "who": "N",
+  "text": "Remember. Use your senses to find clues.",
+  "start": 104.222,
+  "end": 107.805
+ },
+ {
+  "who": "N",
+  "text": "Say it with me. Use your senses to find clues.",
+  "start": 108.705,
+  "end": 113.043
+ },
+ {
+  "who": "N",
+  "text": "Try it at home. Hide a toy in a sock. Shake it. Feel it. Guess!",
+  "start": 115.243,
+  "end": 121.861
+ },
+ {
+  "who": "N",
+  "text": "Next case: un, re and dis change words.",
+  "start": 122.761,
+  "end": 128.169
+ }
+]

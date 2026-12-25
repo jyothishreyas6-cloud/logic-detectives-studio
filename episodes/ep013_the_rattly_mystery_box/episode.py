@@ -300,11 +300,9 @@ def science_corner(ctx, T, ep):
     ellipse(ctx, 540, 1720, 500, 90, "#B9C6B0", 0.7)
     # the low timber bench
     rrect(ctx, 30, SOIL_Y - 40, 1020, 60, 18, "#C89B6A")
-    rrect(ctx, 30, SOIL_Y + 18, 1020, 120, 10, "#A97C52")
-    for k in range(3):
-        rrect(ctx, 30, SOIL_Y + 44 + k * 32, 1020, 2, 0, "#946A44", 0.7)
-    rrect(ctx, 60, SOIL_Y + 138, 30, 290, 6, "#946A44")
-    rrect(ctx, 990, SOIL_Y + 138, 30, 290, 6, "#946A44")
+    rrect(ctx, 30, SOIL_Y + 18, 1020, 1440 - SOIL_Y - 18, 10, "#A97C52")
+    for k in range(4):
+        rrect(ctx, 30, SOIL_Y + 50 + k * 36, 1020, 2, 0, "#946A44", 0.7)
     # a jar of pencils (far left) and a small pot plant (far right) on the bench
     rrect(ctx, 80, SOIL_Y - 150, 70, 120, 14, "#D7E4E8", 0.9)
     for dx, col in ((-14, "#C46A55"), (0, "#F2C85B"), (14, "#6E8460")):
@@ -521,10 +519,10 @@ def cards(ctx, ep, T):
                                          (icon_paw, "touch"), (icon_nose, "smell"))):
             b = a * prog(T, word_t(ep, 6, 1 + k_, 6), word_t(ep, 6, 1 + k_, 6) + 0.3)
             dim = 1 - 0.6 * prog(T, S(7) - 0.2, S(7) + 0.2) * (k_ != 3)
-            fn(ctx, xs[k_], 330, b * dim)
-            text(ctx, lab, xs[k_], 430, 40, INK, b * dim)
+            fn(ctx, xs[k_], 305, b * dim)
+            text(ctx, lab, xs[k_], 395, 40, INK, b * dim)
         c = a * prog(T, word_t(ep, 7, 3, 9), word_t(ep, 7, 3, 9) + 0.3)
-        sausage_sizzle(ctx, 890, 520, c)
+        sausage_sizzle(ctx, 890, 500, c)
         c = a * prog(T, S(8) - 0.1, S(8) + 0.3)
         rrect(ctx, 240, 480, 320, 64, 30, "#FBF1DC", c)
         text(ctx, "No tasting!", 400, 512, 38, "#C46A55", c)
