@@ -48,48 +48,46 @@ SENTENCE_LIMIT = 10
 
 LINES = [
     Line("B", "Case open!", gap=0.4),                                          # 0
-    Line("I", "Hey! That's not fair! I'm hungry, and lunch is still packed!", gap=0.6),  # 1
+    Line("I", "Hey! That's not fair! I'm so hungry!", gap=0.6),             # 1
     Line("O", "Mabel's note says unpack. What does that mean?", gap=0.6),      # 2
     Line("N", "Today's case: how do un, re and dis change words?", gap=0.6,
          say="Today's case: how do un, ree, and dis, change words?"),          # 3
-    Line("N", "These small parts are called prefixes.", gap=0.6),              # 4
-    Line("N", "A prefix sits at the front of a word.", gap=0.6),               # 5
-    Line("N", "It changes what the word means.", gap=0.8),                     # 6
-    Line("N", "It's like your footy boots. Tie, untie, retie!", gap=0.6),      # 7
-    Line("N", "Un and dis mean not, or the opposite.", gap=0.6),               # 8
-    Line("N", "Re means again.", gap=0.8, say="Ree means again."),             # 9
-    Line("O", "Unpack means pack it more! I just know it!", gap=0.6),          # 10
-    Line("I", "Hmm. Is that really what un means?", gap=0.6),                  # 11
-    Line("B", "Let's not guess. Let's test.", gap=0.6),                        # 12
-    Line("B", "Can you point to the prefix on the note?", gap=3.5),            # 13
-    Line("B", "What do you think unpack means?", gap=0.6),                     # 14
-    Line("N", "A. Put more in.", gap=0.6),                                     # 15
-    Line("N", "B. Take things out.", gap=0.6),                                 # 16
-    Line("N", "Pause and think.", gap=5.0),                                    # 17
-    Line("B", "First, cover the prefix. Now we see pack.", gap=0.8),           # 18
-    Line("N", "Pack means put things in.", gap=0.8),                           # 19
-    Line("B", "Next, put un back on the front.", gap=0.8),                     # 20
-    Line("N", "Un means the opposite. The opposite of in is out.", gap=0.8),   # 21
-    Line("N", "It's B! Unpack means take things out!", gap=0.6),               # 22
-    Line("O", "Oh! I was squashing it shut!", gap=0.6),                        # 23
-    Line("B", "Let's check. Let's unpack the lunchbox.", gap=1.4),             # 24
-    Line("N", "Out come a sandwich, a mandarin and an apple!", gap=0.6),       # 25
-    Line("I", "A prefix at the front changes the meaning.", gap=0.6),          # 26
-    Line("B", "Case solved!", gap=1.7),                                        # 27
-    Line("O", "Yum! Can I re-eat lunch? Lunch again!", gap=0.5,
-         say="Yum! Can I ree-eat lunch? Lunch again!"),                        # 28
-    Line("I", "Otto! You haven't eaten it once yet!", gap=0.6),                # 29
-    Line("N", "Remember. A prefix at the front changes the meaning.", gap=0.9),  # 30
-    Line("N", "Say it with me. A prefix at the front changes the meaning.", gap=2.2),  # 31
-    Line("N", "Try it at home. Tie a shoelace. Untie it. Retie it!", gap=0.9),  # 32
-    Line("N", "Next case: rhyming pairs, like cat, hat and mat.", gap=0.6),    # 33
+    Line("N", "A prefix sits at the front of a word.", gap=0.6),               # 4
+    Line("N", "It's like your footy boots. Tie, untie, retie!", gap=0.6),      # 5
+    Line("N", "Un and dis mean not, or the opposite.", gap=0.6),               # 6
+    Line("N", "Re means again.", gap=0.8, say="Ree means again."),             # 7
+    Line("O", "Unpack means pack it more! I just know it!", gap=0.6),          # 8
+    Line("I", "Hmm. Is that really what un means?", gap=0.6),                  # 9
+    Line("B", "Let's not guess. Let's test.", gap=0.6),                        # 10
+    Line("B", "Can you point to the prefix on the note?", gap=3.0),            # 11
+    Line("B", "What do you think unpack means?", gap=0.6),                     # 12
+    Line("N", "A. Put more in.", gap=0.6),                                     # 13
+    Line("N", "B. Take things out.", gap=0.6),                                 # 14
+    Line("N", "Pause and think.", gap=5.0),                                    # 15
+    Line("B", "First, cover the prefix. Now we see pack.", gap=0.8),           # 16
+    Line("N", "Pack means put things in.", gap=0.8),                           # 17
+    Line("B", "Next, put un back on the front.", gap=0.8),                     # 18
+    Line("N", "Un means the opposite. The opposite of in is out.", gap=0.8),   # 19
+    Line("N", "It's B! Unpack means take things out!", gap=0.6),               # 20
+    Line("O", "Oh! I was squashing it shut!", gap=0.6),                        # 21
+    Line("B", "Let's unpack the lunchbox.", gap=1.4),             # 22
+    Line("N", "Out come a sandwich, a mandarin and an apple!", gap=0.6),       # 23
+    Line("I", "A prefix at the front changes the meaning.", gap=0.6),          # 24
+    Line("B", "Case solved!", gap=1.7),                                        # 25
+    Line("O", "Yum! Can I re-eat lunch?", gap=0.5,
+         say="Yum! Can I ree-eat lunch?"),                        # 26
+    Line("I", "Otto! You haven't eaten it yet!", gap=0.6),                # 27
+    Line("N", "Remember. A prefix at the front changes the meaning.", gap=0.9),  # 28
+    Line("N", "Say it with me. A prefix at the front changes the meaning.", gap=2.2),  # 29
+    Line("N", "Try it at home. Tie a shoelace. Untie it. Retie it!", gap=0.9),  # 30
+    Line("N", "Next case: rhyming pairs, like cat, hat and mat.", gap=0.6),    # 31
 ]
 
-STRIP_HIDDEN = {3, 27, 30}
-CHILD_TURN = 31
-STAMP_LINE = 27
+STRIP_HIDDEN = {3, 25, 28}
+CHILD_TURN = 29
+STAMP_LINE = 25
 OPEN_LINE = 0
-CUT = [(0, 3), (18, 23), (26, 27), (31, 31), (33, 33)]
+CUT = [(0, 3), (16, 21), (24, 25), (29, 29), (31, 31)]
 
 
 # ---------------------------------------------------------------- props
@@ -187,7 +185,7 @@ FOODS = (sandwich, mandarin, apple)
 def box_tilt(ep, T):
     """Small wobble angle of the lunchbox (radians): Otto squashing the lid after line 10."""
     w = 0.0
-    for t0, dur, amp in ((ep.e(10) - 0.1, 0.9, 0.03),):
+    for t0, dur, amp in ((ep.e(8) - 0.1, 0.9, 0.03),):
         if t0 <= T <= t0 + dur:
             u = (T - t0) / dur
             w += amp * math.sin(u * math.pi * 6) * (1 - u)
@@ -195,21 +193,21 @@ def box_tilt(ep, T):
 
 
 def squash_times(ep):
-    t0 = ep.e(10) - 0.1
+    t0 = ep.e(8) - 0.1
     return [t0 + 0.05, t0 + 0.35, t0 + 0.65]
 
 
 def lid_open(ep, T):
     """0 clipped shut, 1 hinged open (from "unpack" in line 24), closed again for the loop."""
-    t = word_t(ep, 24, 3, 6)
-    return ease(prog(T, t, t + 0.6)) * (1 - prog(T, ep.e(33) + 0.1, ep.total - 0.6))
+    t = word_t(ep, 22, 1, 4)
+    return ease(prog(T, t, t + 0.6)) * (1 - prog(T, ep.e(31) + 0.1, ep.total - 0.6))
 
 
 def food_pos(ep, T, j):
     """(x, y, alpha) of food j: lifted out over the rim in line 24 to 25, back in for the loop."""
-    t0 = word_t(ep, 24, 3, 6) + 0.7 + j * 0.55
+    t0 = word_t(ep, 22, 1, 4) + 0.7 + j * 0.55
     p = ease(prog(T, t0, t0 + 0.8))
-    back = prog(T, ep.e(33) + 0.1, ep.total - 0.6)
+    back = prog(T, ep.e(31) + 0.1, ep.total - 0.6)
     if p <= 0 or back >= 1:
         return None
     x = lerp(BOX_X + (j - 1) * 60, FOOD_XS[j], p)
@@ -328,20 +326,20 @@ def cues(ep):
     note = (BOX_X - BOX_W / 2 + 70, SOIL_Y - 24 - BOX_H * 0.42)
     return [
         ("lens", ep.s(2) - 0.1, ep.e(2) + 0.5, note[0], note[1], 300, 860, 120, 2.6),
-        ("ring", ep.s(11) - 0.1, ep.e(11) + 0.5, BOX_X, by - 20, 280, 200),
-        ("zoom", word_t(ep, 24, 3, 6) - 0.3, ep.e(24) + 0.6, BOX_X, by, 1.2),
-        ("ring", ep.s(25) - 0.1, ep.e(25) + 0.5, 580, SOIL_Y - 40, 470, 90),
+        ("ring", ep.s(9) - 0.1, ep.e(9) + 0.5, BOX_X, by - 20, 280, 200),
+        ("zoom", word_t(ep, 22, 1, 4) - 0.3, ep.e(22) + 0.6, BOX_X, by, 1.2),
+        ("ring", ep.s(23) - 0.1, ep.e(23) + 0.5, 580, SOIL_Y - 40, 470, 90),
     ]
 
 
 def foley(ep):
     S, E = ep.s, ep.e
-    out = [("whoosh", S(3) - 0.3), ("whoosh", S(4) - 0.3), ("whoosh", S(15) - 0.3)]
+    out = [("whoosh", S(3) - 0.3), ("whoosh", S(4) - 0.3), ("whoosh", S(13) - 0.3)]
     out += [("step", t) for t in squash_times(ep)]
-    out.append(("snip", word_t(ep, 24, 3, 6)))
-    out += [("pop", word_t(ep, 24, 3, 6) + 1.5 + j * 0.55) for j in range(3)]
-    out.append(("step", S(27) + 0.5))
-    out.append(("whoosh", S(30) - 0.3))
+    out.append(("snip", word_t(ep, 22, 1, 4)))
+    out += [("pop", word_t(ep, 22, 1, 4) + 1.5 + j * 0.55) for j in range(3)]
+    out.append(("step", S(25) + 0.5))
+    out.append(("whoosh", S(28) - 0.3))
     return out
 
 
@@ -363,41 +361,41 @@ def poses(ep, T):
         I.update(expr="sad", point=(BOX_X + 120, SOIL_Y - 120), amt=ramp(S(1)))
     if during(2, 0.1, 0.4):
         O.update(expr="think", point=(note[0], note[1] - 20), amt=ramp(S(2)))
-    if during(7, 0.2, 0.4):
+    if during(5, 0.2, 0.4):
         O["expr"] = I["expr"] = "happy"
-    if during(10, 0.1, 0.9):
-        O.update(expr="happy", point=(BOX_X - 140, HOLE_Y - 20), amt=ramp(S(10)))
-    if during(11, 0.1, 0.5):
-        I.update(expr="think", point=(BOX_X + 120, SOIL_Y - 120), amt=ramp(S(11)))
-    if S(12) - 0.2 <= T <= E(13) + 3.9:
-        B["expr"] = "think" if T < S(13) else "happy"
-    if during(13, 0.1, 3.4):
-        B.update(point=(note[0] + 20, note[1] - 10), amt=ramp(S(13)))
-    if S(14) <= T <= E(17) + 5.0:
+    if during(8, 0.1, 0.9):
+        O.update(expr="happy", point=(BOX_X - 140, HOLE_Y - 20), amt=ramp(S(8)))
+    if during(9, 0.1, 0.5):
+        I.update(expr="think", point=(BOX_X + 120, SOIL_Y - 120), amt=ramp(S(9)))
+    if S(10) - 0.2 <= T <= E(11) + 3.9:
+        B["expr"] = "think" if T < S(11) else "happy"
+    if during(11, 0.1, 3.4):
+        B.update(point=(note[0] + 20, note[1] - 10), amt=ramp(S(11)))
+    if S(12) <= T <= E(15) + 5.0:
         O["expr"] = I["expr"] = "think"
-    if S(18) - 0.2 <= T <= E(21) + 0.6:
+    if S(16) - 0.2 <= T <= E(19) + 0.6:
         B["expr"] = "happy"
         O["expr"] = I["expr"] = "think"
-    if during(18, 0.1, 0.6):
-        B.update(point=(note[0] + 20, note[1] - 10), amt=ramp(S(18)))
-    if during(22, 0.2, 0.3):
+    if during(16, 0.1, 0.6):
+        B.update(point=(note[0] + 20, note[1] - 10), amt=ramp(S(16)))
+    if during(20, 0.2, 0.3):
         I["expr"] = "happy"
-    if during(23, 0.2, 0.8):
+    if during(21, 0.2, 0.8):
         O["expr"] = "surprise"
-    if S(24) - 0.2 <= T <= E(26) + 0.4:
+    if S(22) - 0.2 <= T <= E(24) + 0.4:
         B["expr"] = O["expr"] = I["expr"] = "happy"
-    if during(24, 0.1, 0.4):
-        B.update(point=(top[0] + 60, top[1] - 20), amt=ramp(S(24)))
-    if T >= S(27) - 0.2:
+    if during(22, 0.1, 0.4):
+        B.update(point=(top[0] + 60, top[1] - 20), amt=ramp(S(22)))
+    if T >= S(25) - 0.2:
         B["expr"] = O["expr"] = I["expr"] = "happy"
-        hop = (T - S(27)) / 0.55
+        hop = (T - S(25)) / 0.55
         if 0 <= hop <= 1:
             O["jump"] = 42 * math.sin(math.pi * hop)
-    if during(28, 0.1, 0.3):
-        O.update(point=(FOOD_XS[0], SOIL_Y - 30), amt=ramp(S(28)))
-    if during(29, 0.2, 0.4):
+    if during(26, 0.1, 0.3):
+        O.update(point=(FOOD_XS[0], SOIL_Y - 30), amt=ramp(S(26)))
+    if during(27, 0.2, 0.4):
         I["expr"] = "surprise"
-    if during(33, 0.1, 0.5):
+    if during(31, 0.1, 0.5):
         I["expr"] = "surprise"
     return {"B": B, "O": O, "I": I}
 
@@ -459,8 +457,8 @@ def mini_box(ctx, x, y, a, open_=False):
 
 def pause_ring(ctx, ep, T, a):
     S, E = ep.s, ep.e
-    g0, g1 = E(17) + 0.2, E(17) + 4.9
-    ra = a * window(T, S(17), S(18) + 0.3, 0.3, 0.4)
+    g0, g1 = E(15) + 0.2, E(15) + 4.9
+    ra = a * window(T, S(15), S(16) + 0.3, 0.3, 0.4)
     if ra <= 0:
         return
     cx, cy = W / 2, 520
@@ -496,34 +494,34 @@ def cards(ctx, ep, T):
         word2(ctx, (("How do ", INK), ("un", OCHRE), (", ", INK), ("re", SAGE)), W / 2, 360, 78, a)
         word2(ctx, (("and ", INK), ("dis", PURPLE), (" change words?", INK)), W / 2, 460, 70, a)
     # prefixes: at the front; footy boots tie, untie, retie; what un, dis and re mean
-    a = window(T, S(4) - 0.2, E(9) + 0.9)
+    a = window(T, S(4) - 0.2, E(7) + 0.9)
     if a > 0:
         card(ctx, 70, 140, 940, 420, a)
         text(ctx, "Prefixes", W / 2, 200, 56, "#9C7429", a)
-        b = a * prog(T, S(5), S(5) + 0.4)
+        b = a * prog(T, S(4), S(4) + 0.4)
         word2(ctx, (("un", OCHRE), (" + pack = ", INK), ("un", OCHRE), ("pack", INK)), W / 2, 305, 64, b)
-        b = a * prog(T, word_t(ep, 7, 5, 8), word_t(ep, 7, 5, 8) + 0.3)
+        b = a * prog(T, word_t(ep, 5, 5, 8), word_t(ep, 5, 5, 8) + 0.3)
         word2(ctx, (("tie", INK),), 250, 405, 62, b)
-        b = a * prog(T, word_t(ep, 7, 6, 8), word_t(ep, 7, 6, 8) + 0.3)
+        b = a * prog(T, word_t(ep, 5, 6, 8), word_t(ep, 5, 6, 8) + 0.3)
         word2(ctx, (("un", OCHRE), ("tie", INK)), W / 2, 405, 62, b)
-        b = a * prog(T, word_t(ep, 7, 7, 8), word_t(ep, 7, 7, 8) + 0.3)
+        b = a * prog(T, word_t(ep, 5, 7, 8), word_t(ep, 5, 7, 8) + 0.3)
         word2(ctx, (("re", SAGE), ("tie", INK)), 830, 405, 62, b)
-        dim = 1 - 0.55 * prog(T, S(8) - 0.2, S(8) + 0.2)
+        dim = 1 - 0.55 * prog(T, S(6) - 0.2, S(6) + 0.2)
         if dim < 1:
             rrect(ctx, 130, 350, 820, 80, 30, "#FFFFFF", (1 - dim) * a)
-        b = a * prog(T, S(8), S(8) + 0.4)
+        b = a * prog(T, S(6), S(6) + 0.4)
         chip(ctx, "un", 180, 490, OCHRE, b, w=120, h=70, size=44)
         chip(ctx, "dis", 320, 490, PURPLE, b, w=130, h=70, size=44)
         text(ctx, "= not", 480, 490, 44, INK, b)
-        b = a * prog(T, S(9), S(9) + 0.4)
+        b = a * prog(T, S(7), S(7) + 0.4)
         chip(ctx, "re", 680, 490, SAGE, b, w=120, h=70, size=44)
         text(ctx, "= again", 850, 490, 44, INK, b)
     # A or B
-    aA = window(T, S(15) - 0.2, E(22) + 0.6)
+    aA = window(T, S(13) - 0.2, E(20) + 0.6)
     if aA > 0:
-        aA2 = aA * prog(T, S(15) - 0.2, S(15) + 0.2)
-        aB = aA * prog(T, S(16) - 0.2, S(16) + 0.2)
-        picked = prog(T, S(22) + 0.1, S(22) + 0.5)
+        aA2 = aA * prog(T, S(13) - 0.2, S(13) + 0.2)
+        aB = aA * prog(T, S(14) - 0.2, S(14) + 0.2)
+        picked = prog(T, S(20) + 0.1, S(20) + 0.5)
         aA2 = aA2 * (1 - 0.5 * picked)
         card(ctx, 70, 150, 450, 300, aA2)
         ellipse(ctx, 134, 210, 38, 38, OCHRE, aA2)
@@ -541,12 +539,12 @@ def cards(ctx, ep, T):
             tick_box(ctx, 560, 150, 450, 300, picked * aB)
         pause_ring(ctx, ep, T, aA)
         # the word under test: cover the prefix, then put it back
-        wa = aA * window(T, S(18) - 0.1, E(22) + 0.3)
+        wa = aA * window(T, S(16) - 0.1, E(20) + 0.3)
         if wa > 0:
             rrect(ctx, 340, 470, 400, 110, 40, "#FFFFFF", 0.95 * wa)
             word2(ctx, (("un", OCHRE), ("pack", INK)), W / 2, 545, 64, wa)
-            cov = ease(prog(T, word_t(ep, 18, 1, 7), word_t(ep, 18, 1, 7) + 0.4)) * \
-                (1 - ease(prog(T, word_t(ep, 20, 2, 7), word_t(ep, 20, 2, 7) + 0.4)))
+            cov = ease(prog(T, word_t(ep, 16, 1, 7), word_t(ep, 16, 1, 7) + 0.4)) * \
+                (1 - ease(prog(T, word_t(ep, 18, 2, 7), word_t(ep, 18, 2, 7) + 0.4)))
             if cov > 0:
                 ctx.select_font_face(R.FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
                 ctx.set_font_size(64)
@@ -555,25 +553,25 @@ def cards(ctx, ep, T):
                 x0 = W / 2 - wt / 2
                 rrect(ctx, x0 - 10, 490, wu + 20, 74, 14, "#E8D49A", wa * cov)
     # recap
-    ra = window(T, S(30) - 0.3, S(33) - 0.1, 0.5, 0.5)
+    ra = window(T, S(28) - 0.3, S(31) - 0.1, 0.5, 0.5)
     if ra > 0:
         card(ctx, 30, 130, 1020, 1010, ra, "#FBF6EC", 1.0)
         rrect(ctx, 300, 160, 480, 110, 50, OCHRE, ra)
         text(ctx, "Remember", W / 2, 215, 62, "#FFFFFF", ra)
-        r1 = ra * prog(T, S(30) + 0.3, S(30) + 0.9)
+        r1 = ra * prog(T, S(28) + 0.3, S(28) + 0.9)
         rrect(ctx, 100, 300, 880, 340, 36, "#FFFFFF", 0.95 * r1)
         chip(ctx, "un", 350, 400, OCHRE, r1)
         chip(ctx, "re", 540, 400, SAGE, r1)
         chip(ctx, "dis", 730, 400, PURPLE, r1)
         text(ctx, "A prefix at the front", W / 2, 525, 56, INK, r1)
         text(ctx, "changes the meaning.", W / 2, 595, 56, INK, r1)
-        r2 = ra * prog(T, S(32), S(32) + 0.6)
+        r2 = ra * prog(T, S(30), S(30) + 0.6)
         rrect(ctx, 100, 670, 880, 340, 36, "#FFFFFF", 0.95 * r2)
         text(ctx, "Try it at home:", W / 2, 730, 50, "#9C7429", r2)
         text(ctx, "Tie a shoelace.", W / 2, 810, 54, INK, r2)
         word2(ctx, (("Un", OCHRE), ("tie it. ", INK), ("Re", SAGE), ("tie it!", INK)), W / 2, 900, 54, r2)
     # teaser
-    ta = window(T, S(33) - 0.1, ep.total - 1.0, 0.4, 0.5)
+    ta = window(T, S(31) - 0.1, ep.total - 1.0, 0.4, 0.5)
     if ta > 0:
         card(ctx, 140, 170, 800, 460, ta)
         rrect(ctx, 330, 200, 420, 100, 46, SAGE, ta)
