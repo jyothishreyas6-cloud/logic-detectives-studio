@@ -1,0 +1,211 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case open!"
+  },
+  {
+   "i": 1,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Hey! That's not fair! I'm hungry, and lunch is still packed!"
+  },
+  {
+   "i": 2,
+   "who": "O",
+   "voice": "otto",
+   "text": "Mabel's note says unpack. What does that mean?"
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Today's case: how do un, re and dis change words?",
+   "say": "Today's case: how do un, ree, and dis, change words?"
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "voice": "narrator",
+   "text": "These small parts are called prefixes."
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "voice": "narrator",
+   "text": "A prefix sits at the front of a word."
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It changes what the word means."
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It's like your footy boots. Tie, untie, retie!"
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Un and dis mean not, or the opposite."
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Re means again.",
+   "say": "Ree means again."
+  },
+  {
+   "i": 10,
+   "who": "O",
+   "voice": "otto",
+   "text": "Unpack means pack it more! I just know it!"
+  },
+  {
+   "i": 11,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Hmm. Is that really what un means?"
+  },
+  {
+   "i": 12,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's not guess. Let's test."
+  },
+  {
+   "i": 13,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Can you point to the prefix on the note?"
+  },
+  {
+   "i": 14,
+   "who": "B",
+   "voice": "bramble",
+   "text": "What do you think unpack means?"
+  },
+  {
+   "i": 15,
+   "who": "N",
+   "voice": "narrator",
+   "text": "A. Put more in."
+  },
+  {
+   "i": 16,
+   "who": "N",
+   "voice": "narrator",
+   "text": "B. Take things out."
+  },
+  {
+   "i": 17,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Pause and think."
+  },
+  {
+   "i": 18,
+   "who": "B",
+   "voice": "bramble",
+   "text": "First, cover the prefix. Now we see pack."
+  },
+  {
+   "i": 19,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Pack means put things in."
+  },
+  {
+   "i": 20,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Next, put un back on the front."
+  },
+  {
+   "i": 21,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Un means the opposite. The opposite of in is out."
+  },
+  {
+   "i": 22,
+   "who": "N",
+   "voice": "narrator",
+   "text": "It's B! Unpack means take things out!"
+  },
+  {
+   "i": 23,
+   "who": "O",
+   "voice": "otto",
+   "text": "Oh! I was squashing it shut!"
+  },
+  {
+   "i": 24,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Let's check. Let's unpack the lunchbox."
+  },
+  {
+   "i": 25,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Out come a sandwich, a mandarin and an apple!"
+  },
+  {
+   "i": 26,
+   "who": "I",
+   "voice": "ivy",
+   "text": "A prefix at the front changes the meaning."
+  },
+  {
+   "i": 27,
+   "who": "B",
+   "voice": "bramble",
+   "text": "Case solved!"
+  },
+  {
+   "i": 28,
+   "who": "O",
+   "voice": "otto",
+   "text": "Yum! Can I re-eat lunch? Lunch again!",
+   "say": "Yum! Can I ree-eat lunch? Lunch again!"
+  },
+  {
+   "i": 29,
+   "who": "I",
+   "voice": "ivy",
+   "text": "Otto! You haven't eaten it once yet!"
+  },
+  {
+   "i": 30,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Remember. A prefix at the front changes the meaning."
+  },
+  {
+   "i": 31,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Say it with me. A prefix at the front changes the meaning."
+  },
+  {
+   "i": 32,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Try it at home. Tie a shoelace. Untie it. Retie it!"
+  },
+  {
+   "i": 33,
+   "who": "N",
+   "voice": "narrator",
+   "text": "Next case: rhyming pairs, like cat, hat and mat."
+  }
+ ]
+}
