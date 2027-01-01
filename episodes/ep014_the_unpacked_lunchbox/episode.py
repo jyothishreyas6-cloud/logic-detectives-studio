@@ -325,7 +325,7 @@ def cues(ep):
     by = SOIL_Y - 24 - BOX_H / 2
     note = (BOX_X - BOX_W / 2 + 70, SOIL_Y - 24 - BOX_H * 0.42)
     return [
-        ("lens", ep.s(2) - 0.1, ep.e(2) + 0.5, note[0], note[1], 300, 860, 120, 2.6),
+        ("lens", ep.s(2) - 0.1, ep.e(2) + 0.5, note[0], note[1], 300, 860, 130, 2.0),
         ("ring", ep.s(9) - 0.1, ep.e(9) + 0.5, BOX_X, by - 20, 280, 200),
         ("zoom", word_t(ep, 22, 1, 4) - 0.3, ep.e(22) + 0.6, BOX_X, by, 1.2),
         ("ring", ep.s(23) - 0.1, ep.e(23) + 0.5, 580, SOIL_Y - 40, 470, 90),
@@ -370,14 +370,14 @@ def poses(ep, T):
     if S(10) - 0.2 <= T <= E(11) + 3.9:
         B["expr"] = "think" if T < S(11) else "happy"
     if during(11, 0.1, 3.4):
-        B.update(point=(note[0] + 20, note[1] - 10), amt=ramp(S(11)))
+        B.update(face=-1, point=(note[0] + 20, note[1] - 10), amt=ramp(S(11)))
     if S(12) <= T <= E(15) + 5.0:
         O["expr"] = I["expr"] = "think"
     if S(16) - 0.2 <= T <= E(19) + 0.6:
         B["expr"] = "happy"
         O["expr"] = I["expr"] = "think"
     if during(16, 0.1, 0.6):
-        B.update(point=(note[0] + 20, note[1] - 10), amt=ramp(S(16)))
+        B.update(face=-1, point=(note[0] + 20, note[1] - 10), amt=ramp(S(16)))
     if during(20, 0.2, 0.3):
         I["expr"] = "happy"
     if during(21, 0.2, 0.8):
@@ -551,7 +551,7 @@ def cards(ctx, ep, T):
                 wu = ctx.text_extents("un")[4]
                 wt = ctx.text_extents("unpack")[4]
                 x0 = W / 2 - wt / 2
-                rrect(ctx, x0 - 10, 490, wu + 20, 74, 14, "#E8D49A", wa * cov)
+                rrect(ctx, x0 - 10, 490, wu + 12, 74, 14, "#E8D49A", wa * cov)
     # recap
     ra = window(T, S(28) - 0.3, S(31) - 0.1, 0.5, 0.5)
     if ra > 0:

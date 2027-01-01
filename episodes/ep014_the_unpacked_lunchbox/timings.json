@@ -7,200 +7,188 @@
  },
  {
   "who": "I",
-  "text": "Hey! That's not fair! I'm hungry, and lunch is still packed!",
+  "text": "Hey! That's not fair! I'm so hungry!",
   "start": 1.679,
-  "end": 6.152
+  "end": 5.123
  },
  {
   "who": "O",
   "text": "Mabel's note says unpack. What does that mean?",
-  "start": 6.752,
-  "end": 10.094
+  "start": 5.723,
+  "end": 9.065
  },
  {
   "who": "N",
   "text": "Today's case: how do un, re and dis change words?",
-  "start": 10.694,
-  "end": 15.957
- },
- {
-  "who": "N",
-  "text": "These small parts are called prefixes.",
-  "start": 16.557,
-  "end": 19.367
+  "start": 9.665,
+  "end": 14.928
  },
  {
   "who": "N",
   "text": "A prefix sits at the front of a word.",
-  "start": 19.967,
-  "end": 23.993
- },
- {
-  "who": "N",
-  "text": "It changes what the word means.",
-  "start": 24.593,
-  "end": 27.401
+  "start": 15.528,
+  "end": 19.554
  },
  {
   "who": "N",
   "text": "It's like your footy boots. Tie, untie, retie!",
-  "start": 28.201,
-  "end": 32.206
+  "start": 20.154,
+  "end": 24.159
  },
  {
   "who": "N",
   "text": "Un and dis mean not, or the opposite.",
-  "start": 32.806,
-  "end": 36.563
+  "start": 24.759,
+  "end": 28.516
  },
  {
   "who": "N",
   "text": "Re means again.",
-  "start": 37.163,
-  "end": 38.84
+  "start": 29.116,
+  "end": 30.793
  },
  {
   "who": "O",
   "text": "Unpack means pack it more! I just know it!",
-  "start": 39.64,
-  "end": 43.397
+  "start": 31.593,
+  "end": 35.349
  },
  {
   "who": "I",
   "text": "Hmm. Is that really what un means?",
-  "start": 43.997,
-  "end": 46.881
+  "start": 35.949,
+  "end": 38.833
  },
  {
   "who": "B",
   "text": "Let's not guess. Let's test.",
-  "start": 47.481,
-  "end": 49.676
+  "start": 39.433,
+  "end": 41.628
  },
  {
   "who": "B",
   "text": "Can you point to the prefix on the note?",
-  "start": 50.276,
-  "end": 53.3
+  "start": 42.228,
+  "end": 45.252
  },
  {
   "who": "B",
   "text": "What do you think unpack means?",
-  "start": 56.8,
-  "end": 59.518
+  "start": 48.252,
+  "end": 50.97
  },
  {
   "who": "N",
   "text": "A. Put more in.",
-  "start": 60.118,
-  "end": 62.02
+  "start": 51.57,
+  "end": 53.472
  },
  {
   "who": "N",
   "text": "B. Take things out.",
-  "start": 62.62,
-  "end": 64.417
+  "start": 54.072,
+  "end": 55.869
  },
  {
   "who": "N",
   "text": "Pause and think.",
-  "start": 65.017,
-  "end": 66.841
+  "start": 56.469,
+  "end": 58.293
  },
  {
   "who": "B",
   "text": "First, cover the prefix. Now we see pack.",
-  "start": 71.841,
-  "end": 75.859
+  "start": 63.293,
+  "end": 67.311
  },
  {
   "who": "N",
   "text": "Pack means put things in.",
-  "start": 76.659,
-  "end": 78.966
+  "start": 68.111,
+  "end": 70.418
  },
  {
   "who": "B",
   "text": "Next, put un back on the front.",
-  "start": 79.766,
-  "end": 82.864
+  "start": 71.218,
+  "end": 74.316
  },
  {
   "who": "N",
   "text": "Un means the opposite. The opposite of in is out.",
-  "start": 83.664,
-  "end": 88.982
+  "start": 75.116,
+  "end": 80.434
  },
  {
   "who": "N",
   "text": "It's B! Unpack means take things out!",
-  "start": 89.782,
-  "end": 92.969
+  "start": 81.234,
+  "end": 84.421
  },
  {
   "who": "O",
   "text": "Oh! I was squashing it shut!",
-  "start": 93.569,
-  "end": 96.068
+  "start": 85.021,
+  "end": 87.52
  },
  {
   "who": "B",
-  "text": "Let's check. Let's unpack the lunchbox.",
-  "start": 96.668,
-  "end": 99.241
+  "text": "Let's unpack the lunchbox.",
+  "start": 88.12,
+  "end": 89.834
  },
  {
   "who": "N",
   "text": "Out come a sandwich, a mandarin and an apple!",
-  "start": 100.641,
-  "end": 104.735
+  "start": 91.234,
+  "end": 95.328
  },
  {
   "who": "I",
   "text": "A prefix at the front changes the meaning.",
-  "start": 105.335,
-  "end": 108.597
+  "start": 95.928,
+  "end": 99.19
  },
  {
   "who": "B",
   "text": "Case solved!",
-  "start": 109.197,
-  "end": 110.224
+  "start": 99.79,
+  "end": 100.817
  },
  {
   "who": "O",
-  "text": "Yum! Can I re-eat lunch? Lunch again!",
-  "start": 111.924,
-  "end": 115.149
+  "text": "Yum! Can I re-eat lunch?",
+  "start": 102.517,
+  "end": 104.933
  },
  {
   "who": "I",
-  "text": "Otto! You haven't eaten it once yet!",
-  "start": 115.649,
-  "end": 118.594
+  "text": "Otto! You haven't eaten it yet!",
+  "start": 105.433,
+  "end": 108.032
  },
  {
   "who": "N",
   "text": "Remember. A prefix at the front changes the meaning.",
-  "start": 119.194,
-  "end": 123.36
+  "start": 108.632,
+  "end": 112.798
  },
  {
   "who": "N",
   "text": "Say it with me. A prefix at the front changes the meaning.",
-  "start": 124.26,
-  "end": 129.526
+  "start": 113.698,
+  "end": 118.964
  },
  {
   "who": "N",
   "text": "Try it at home. Tie a shoelace. Untie it. Retie it!",
-  "start": 131.726,
-  "end": 136.755
+  "start": 121.164,
+  "end": 126.193
  },
  {
   "who": "N",
   "text": "Next case: rhyming pairs, like cat, hat and mat.",
-  "start": 137.655,
-  "end": 141.769
+  "start": 127.093,
+  "end": 131.207
  }
 ]
